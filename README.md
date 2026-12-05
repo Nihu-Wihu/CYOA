@@ -20,4 +20,4 @@ This project includes:
 ### Attributions
 - **Starter Code & Libraries:** Built using the CYOA Game Starter Code with [p5.js](https://p5js.org/) and [p5play](https://p5play.org/).
 - **Font:** [Fredoka](https://fonts.google.com/specimen/Fredoka) via Google Fonts.
-- **Visuals & Artwork:** All character and item illustrations (cat, taiyaki fish, shiny treasures, dandelion, and background stars) were created from scratch using p5.js.![Uploading Screenshot2026-12-0311.30.40AM.png…]()
+- **Visuals & Artwork:** All character and item illustrations (cat, taiyaki fish, shiny treasures, dandelion, and background stars) were created from scratch using p5.js.
