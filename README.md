@@ -1,8 +1,9 @@
 # Choose Your Own Adventure (CYOA) Game: A Cat's Quest for Affection
 Welcome to my Choose Your Own Adventure Game! Play as a shy stray cat on a mission to win over a kind human.
 
-Demo --> 
 <img width="536" height="357" alt="Screenshot2026-12-0311 30 40AM" src="https://github.com/user-attachments/assets/4a581fc3-121b-4087-b63d-a3a39e293516" />
+
+Demo --> 
 
 ### Story Exposition
 You are a usually hidden stray cat who has been secretly watching a kind, peculiar human leave treats out for you. Even though you normally keep your distance, you've decided it's finally time to come out of hiding, return the favor, and earn their friendship! Through different choices—whether hunting for a tasty fish, gathering shiny treasures, or exploring the garden and porch—you will guide the cat on an adventure to find the purr-fect gift and win the human's heart.
