@@ -1,7 +1,7 @@
 # Choose Your Own Adventure (CYOA) Game: A Cat's Quest for Affection
 Welcome to my Choose Your Own Adventure Game! Play as a shy stray cat on a mission to win over a kind human.
 
-<img width="536" height="357" alt="Screenshot2026-12-0311 30 40AM" src="https://github.com/user-attachments/assets/4a581fc3-121b-4087-b63d-a3a39e293516" />
+<img width="900" height="auto" alt="Screenshot 2026-12-05 123442" src="https://github.com/user-attachments/assets/88aa3e15-c0f1-4952-9477-6281414d0587" />
 
 Demo --> https://nihu-wihu.github.io/CYOA/ 
 
